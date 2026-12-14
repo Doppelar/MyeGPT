@@ -1,7 +1,7 @@
 FROM python:3.13-slim
 WORKDIR /app
 COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
+RUN pip install --no-cache-dir -r requirements.txt fastapi-mail
 COPY src/ .
 COPY refdata /refdata
 # ツールは作業フォルダからの相対パス refdata/ を使うため、同じ場所から見えるようにする
